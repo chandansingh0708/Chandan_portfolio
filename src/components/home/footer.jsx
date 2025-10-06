@@ -1,0 +1,13 @@
+export default function Footer() {
+  return (
+    <div className="w-screen h-[8vw] bg-red-600 rounded-t-[50vw] px-[5vw] flex items-center gap-10 justify-center">
+      <span className="font-[font2] text-[6vw] text-[#D3FD50]">Contact us</span>
+      <img src="/image/image.png" className="w-[5vw] h-[5vw]" alt="" />
+      <div className="flex gap-10 items-center">
+        <a href=""><img src="/image/linkdin.png" alt="" className="w-[5vw] h-[5vw]" /></a>
+        <a href=""><img src="/image/instagram.png" alt="" className="w-[5vw] h-[5vw]" /></a>
+        <a href=""><img src="/image/gmail.png" alt="" className="w-[5vw] h-[5vw]" /></a>
+      </div>
+    </div>
+  )
+}

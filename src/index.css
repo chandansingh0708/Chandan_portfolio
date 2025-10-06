@@ -1,0 +1,74 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: font1;
+  src: url(../public/font/Lausanne-300.woff2);
+}
+
+@font-face {
+  font-family: font2;
+  src: url(../public/font/Lausanne-500.woff2);
+}
+::-webkit-scrollbar {
+  display: none;
+}
+body {
+  -ms-overflow-style: none; /* IE/Edge */
+  scrollbar-width: none; /* Firefox */
+}
+
+
+*{
+  box-sizing: border-box;
+}
+body {
+  overflow-x: hidden;
+  color: azure;
+
+  
+}
+
+
+@keyframes firstNameMoving {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-100%);
+  }
+}
+
+@keyframes lastNameMoving {
+  from {
+    transform: translateX(0%);
+  }
+  to {
+    transform: translateX(-100%);
+  }
+}
+html, body, #root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+
+.firstName p{
+  animation: firstNameMoving 10s linear infinite;
+}
+
+.lastName p {
+
+  animation: lastNameMoving 10s linear infinite;
+}
+
+.ProjectText::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 50%;          
+  width: 50vw;
+  height: 10px;
+  background-color: aliceblue;
+  transform: translateX(-50%);  
+}
