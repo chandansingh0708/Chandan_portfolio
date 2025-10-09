@@ -3,7 +3,7 @@ import Video from './video';
 
 export default function HomeTop() {
   return (
-    <div className="flex flex-col font-[font2] uppercase text-center leading-tight px-2 lg:mt-0 mt-[20vw]">
+    <div className="flex flex-col font-[font2] uppercase text-center leading-tight px-2 sm:h-auto justify-center items-center  h-screen">
       <span className="text-[10vw] sm:text-[8.5vw]">Building Ideas</span>
       <div className="flex flex-wrap justify-center items-center gap-2 sm:gap-4 text-[10vw] sm:text-[8.5vw]">
         That
