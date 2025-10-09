@@ -3,15 +3,16 @@ import React from 'react';
 export default function Video() {
   return (
     <div className="videocontainer h-full w-full">
-      <video 
-        autoPlay 
-        loop 
-        muted 
-        preload="auto" 
-        playsInline 
-        className="object-cover h-full w-full" 
-        src="/video/home.mp4"
-      ></video>
+    <video
+  autoPlay
+  loop
+  muted
+  playsInline
+  className="w-full h-full object-cover"
+>
+  <source src="yourvideo.mp4" type="video/mp4" />
+</video>
+
     </div>
   );
 }

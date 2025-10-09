@@ -6,12 +6,14 @@ import HomeBottom from '../components/home/homebottom';
 
 export default function Home() {
   return (
-    <main className="homePageContainer relative w-screen min-h-[100dvh] overflow-hidden">
+<main className="homePageContainer relative w-screen h-[100dvh] overflow-hidden">
+
       <Logo />
 
-      <div className="videocontainer h-full w-full fixed top-0 left-0 -z-10">
-        <Video />
-      </div>
+      <div className="videocontainer fixed inset-0 w-full h-full -z-10 overflow-hidden">
+  <Video />
+</div>
+
 
       <div className="hometop relative">
         <HomeTop />
