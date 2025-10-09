@@ -10,7 +10,7 @@ export default function Video() {
   playsInline
   className="w-full h-full object-cover"
 >
-  <source src="yourvideo.mp4" type="video/mp4" />
+  <source src="/video/home.mp4" type="video/mp4" />
 </video>
 
     </div>
