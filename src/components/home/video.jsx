@@ -7,6 +7,7 @@ export default function Video() {
   autoPlay
   loop
   muted
+   preload="auto"
   playsInline
   className="w-full h-full object-cover"
 >
