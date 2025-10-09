@@ -61,7 +61,7 @@ useGSAP(()=>{
   ".allSkills",
   { backgroundColor: "black" },
   {
-    backgroundColor: "#D3FD50",
+    backgroundColor: "white",
     color:"black",
     scrollTrigger: {
       trigger: bigImg.current,
@@ -78,7 +78,7 @@ useGSAP(()=>{
   bigImg.current,
   { backgroundColor: "black" },
   {
-    backgroundColor: "#D3FD50",
+    backgroundColor: "white",
     color:"black",
     scrollTrigger: {
       trigger: bigImg.current,
@@ -191,34 +191,51 @@ useGSAP(() => {
 
 
       {/* Skills */}
-      <div className="allSkills  py-[5vh]" >
-        <span className="font-[font2] relative text-[15.5vw] text-center pl-[5vw] leading-[18vw]">My Skills</span>
-        <div className="listSkills capitalize font-[font1] pl-[32vw] pr-[2vw] relative -top-[2vw] text-[1.5vw] grid sm:grid-cols-[repeat(3,minmax(100px,1fr))]
- text-center grid-cols-[repeat(2,minmax(100px,1fr))]
- gap-x-5 gap-y-3">
-          {[
-            "JavaScript (ES6+)",
-            "React.js",
-            "Tailwind CSS",
-            "GSAP / Framer Motion",
-            "Node.js",
-            "Express.js",
-            "Rest APIs",
-            "MongoDB",
-            "SQL",
-            "Responsive Design",
-            "Passport.js",
-            "Git & GitHub",
-            
-          ].map((skill, i) => (
-            <span
-              key={i}
-              className="border-2 border-white rounded-xl px-6 py-2 transition-all duration-300 hover:text-yellow-400 hover:border-yellow-400 cursor-pointer"
-            >
-              {skill}
-            </span>
-          ))}
-          <span className="border-2 border-white rounded-xl px-6 py-2 transition-all duration-300 hover:text-red-400 hover:border-red-400 cursor-pointer">More <img src="/image/arrowyellow.png" className="inline-block w-[2vw] ml-3"   alt="" /></span>
+      <div className="allSkills  py-[5vh]  h-fit w-full" >
+        <span className="font-[font2] relative text-[15vw] text-center pl-[5vw] leading-[20vw]">My Skills</span>
+        <div className="listSkills capitalize font-[font1]   px-[7vw] relative -top-[2vw] text-[1.5vw] grid sm:grid-cols-[repeat(3,minmax(100px,1fr))]
+ text-center grid-cols-[repeat(2,minmax(100px,1fr))]  gap-x-5 pt-4">
+          <div className="frontend w-full  p-4  rounded-[5vw] hover:scale-105 transition-transform duration-300 " style={{
+    boxShadow: 'rgba(31, 223, 223, 0.34) 0px -50px 36px -28px inset',
+  }}>
+    <h2 className="text-xl font-semibold mb-4 border-b  pb-2">Frontend Stack</h2>
+    <ol className="list-decimal list-inside space-y-2">
+      <li>HTML</li>
+      <li>CSS / Tailwind CSS / Bootstrap</li>
+      <li>JavaScript</li>
+      <li>React.js</li>
+      <li>GSAP Animations</li>
+      <li>Framer Motion</li>
+    </ol>
+  </div>
+
+  {/* Backend Section */}
+  <div className="backend w-full  p-4 rounded-[5vw] hover:scale-105 transition-transform duration-300" style={{
+    boxShadow: 'rgba(31, 223, 223, 0.34) 0px -50px 36px -28px inset',
+  }}>
+    <h2 className="text-xl font-semibold mb-4 border-b pb-2">Backend Stack</h2>
+    <ol className="list-decimal list-inside space-y-2">
+      <li>Node.js</li>
+      <li>Express.js</li>
+      <li>MongoDB</li>
+      <li>SQL (Schema Design & Optimization)</li>
+      <li>REST APIs</li>
+      <li>Passport.js</li>
+    </ol>
+  </div>
+   <div className="backend w-full  p-4  rounded-[5vw] hover:scale-105 transition-transform duration-300"   style={{
+    boxShadow: 'rgba(31, 223, 223, 0.34) 0px -50px 36px -28px inset',
+  }}
+>
+    <h2 className="text-xl font-semibold mb-4 border-b  pb-1">Programming Language</h2>
+    <ol className="list-decimal list-inside space-y-2">
+       <li>JavaScript</li>
+    <li>C++</li>
+    <li>Python</li>
+
+    </ol>
+  </div>
+
           
         </div>
       </div>
