@@ -23,7 +23,6 @@ export default function Stair({ children }) {
       height: 0,
       duration: 0.4,
       ease: "power4.inOut",
-      transformOrigin: "top right",
       stagger: {
         each: 0.05,
         from: "end",
@@ -34,10 +33,8 @@ export default function Stair({ children }) {
   return (
     <div className="relative w-screen h-screen">
       {showStairs && (
-        <div
-          ref={stairs}
-          className="stairs absolute inset-0 flex z-[999]"
-        >
+      <div ref={stairs} className="stairs absolute inset-0 flex z-[999] overflow-hidden">
+
           <div className="animatedStairs flex-1 h-full bg-rose-500"></div>
           <div className="animatedStairs flex-1 h-full bg-rose-500"></div>
           <div className="animatedStairs flex-1 h-full bg-rose-500"></div>
